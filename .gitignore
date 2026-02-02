@@ -1,0 +1,143 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# production
+/build
+/dist
+
+# misc
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# editor directories and files
+.idea
+.vscode
+*.swp
+*.swo
+*~
+
+# temporary files
+*.tmp
+*.temp
+temp_*
+
+# OS generated files
+Thumbs.db
+
+# backup
+.git.backup
+
+# test files
+*.test.html
+test_*.html
+test_*.js
+check*.html
+check*.js
+detailed_test.html
+order_migration_new.html
+test_filter.html
+test_migration.html
+update-production-list.html
+
+# data backup files
+snowflake-data-*.json
+
+# documentation archive
+BUG_FIXES_SUMMARY.md
+BUTTON_COLOR_FIX_SUMMARY.md
+BUTTON_FIX_FINAL.md
+BUTTON_FIX.md
+COMPREHENSIVE_UI_FIX.md
+FINAL_UI_FIX.md
+INVENTORY_ANALYSIS_FEATURE.md
+SMART_INVENTORY_ALLOCATION.md
+SNOW_EFFECT_UPDATE.md
+TABLE_DISPLAY_FIX.md
+UI_FIX_SUMMARY.md
+UI_REDESIGN_README.md
+
+# temporary scripts
+checkMaterials.js
+findFamilyBoxOrders.js
+test_migration.js
+update-orders.js
+
+# screenshots and media
+新建文件夹/
+
+# Logs
+logs
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory
+coverage
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# parcel-bundler cache
+.cache
+.parcel-cache
+
+# next.js build output
+.next
+out
+
+# nuxt.js build output
+.nuxt
+
+# vuepress build output
+.vuepress/dist
+
+# Serverless directories
+.serverless/
+
+# FuseBox cache
+.fusebox/
+
+# DynamoDB Local files
+.dynamodb/
+
+# TernJS port file
+.tern-port
+
+# Stores VSCode versions
+.vscode-test
+
+# yarn v2
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
